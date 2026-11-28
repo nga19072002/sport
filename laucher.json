@@ -1,42 +1,49 @@
 [
   {
     "name": "YouTube TV",
+    "versionCode": 530304320,
     "version": "5.30.304",
     "package": "com.google.android.youtube.tv",
     "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/youtube_5.30.apk"
   },
   {
     "name": "TPtv_promax",
+    "versionCode": 12,
     "version": "1.1.9",
     "package": "com.tanphat.iptv",
     "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/tptv_promax.apk"
   },
   {
     "name": "CHO PHIM",
+    "versionCode": 20000,
     "version": "2.0.0",
     "package": "com.chophim.tv",
     "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/chophim1.1.0.apk"
   },
   {
     "name": "Bong da Live",
+    "versionCode": 1,
     "version": "1.0",
     "package": "com.bongda.live",
     "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/bongda.live.apk"
   },
   {
     "name": "GET OUT",
+    "versionCode": 14,
     "version": "VIP+F",
     "package": "com.linor.vn.getout",
     "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/Get_Out_2.end.apk"
   },
   {
     "name": "Store vxm",
+    "versionCode": 6,
     "version": "1.4.0",
     "package": "com.vxm.store",
     "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/vxmstore.apk"
   },
   {
     "name": "luxubu tv",
+    "versionCode": 4,
     "version": "1.0.3",
     "package": "app.luxubu",
     "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/luxubu.apk"
