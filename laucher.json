@@ -43,8 +43,8 @@
   },
   {
     "name": "luxubu tv",
-    "versionCode": 6,
-    "version": "1.0.5",
+    "versionCode": 7,
+    "version": "1.0.6",
     "package": "app.luxubu",
     "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/luxubu.apk"
   }
