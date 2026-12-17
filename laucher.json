@@ -1,10 +1,10 @@
 [
   {
     "name": "YouTube TV",
-    "versionCode": 530304320,
-    "version": "5.30.304",
+    "versionCode": 135,
+    "version": "1.0",
     "package": "com.google.android.youtube.tv",
-    "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/youtube_5.30.apk"
+    "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/Youtube66.apk"
   },
   {
     "name": "TPtv_promax",
