@@ -11,41 +11,41 @@
     "versionCode": 12,
     "version": "1.1.9",
     "package": "com.tanphat.iptv",
-    "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/tptv_promax.apk"
+    "apk": "https://www.dropbox.com/scl/fi/o5emtl51dhu802zd5dnnc/tptv_promax.apk?rlkey=vazebq6pzofkc0656azrdzm9s&st=u5sznbxq&dl=1"
   },
   {
     "name": "ximaofilm",
     "versionCode": 22,
     "version": "1.1.2",
     "package": "com.vxm.movies",
-    "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/ximaofilm.apk"
+    "apk": "https://www.dropbox.com/scl/fi/2f9p5qaxi50sktv0sg3kj/ximaofilm.apk?rlkey=ucbzix0cld8tugryhno5skx8r&st=094nq3ct&dl=1"
   },
   {
     "name": "Bong da Live",
     "versionCode": 1,
     "version": "1.0",
     "package": "com.bongda.live",
-    "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/bongda.live.apk"
+    "apk": "https://www.dropbox.com/scl/fi/ox6vnadeer3vsnpce5cro/B_ng____Live_1.0.apk?rlkey=cr91pz4x2u6vnonyivu2ewi53&st=hkugt8r4&dl=1"
   },
   {
     "name": "GET OUT",
     "versionCode": 14,
     "version": "VIP+F",
     "package": "com.linor.vn.getout",
-    "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/Get_Out_2.end.apk"
+    "apk": "https://www.dropbox.com/scl/fi/jaio3pcbmp2l9rr11aqeh/getout.apk?rlkey=to5fhl1pd3se89u4nllsd5suq&st=9ncrpze2&dl=1"
   },
   {
     "name": "Store vxm",
     "versionCode": 6,
     "version": "1.4.0",
     "package": "com.vxm.store",
-    "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/vxmstore.apk"
+    "apk": "https://www.dropbox.com/scl/fi/tqcwqkpeit9ma8rwfdaow/vxmstore1.5.0.apk?rlkey=10ide48h9mxpdnw5cnp0u61sk&st=1oujy0oq&dl=1"
   },
   {
     "name": "luxubu tv",
     "versionCode": 15,
     "version": "1.0.14",
     "package": "app.luxubu",
-    "apk": "https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/luxubu.apk"
+    "apk": "https://www.dropbox.com/scl/fi/q1bbpt82n0ma0zui0dcfu/LuXuBuTV.apk?rlkey=3x7orwwt2f3v2fg9854q00mfx&st=5u6jbrda&dl=1"
   }
 ]
